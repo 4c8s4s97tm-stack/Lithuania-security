@@ -1,29 +1,4 @@
-<!DOCTYPE html>
-<html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Економічна безпека Литви — Аналітичний огляд</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <div class="container nav-container">
-            <div class="logo">EconSecurity<span>.LT</span></div>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Про автора</a></li>
-                    <li><a href="security.html" class="active">Економічна безпека Литви</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-    <main class="container">
-        <section class="page-title">
-            <h1>Економічна безпека Литовської Республіки</h1>
-            <p>Макроекономічний аналіз, динаміка індикаторів та оцінка викликів (2022–2026 рр.)</p>
-        </section>
-        <div class="components-grid">
+<div class="components-grid">
         <div class="comp-card comp-optimal"><strong>Виробнича</strong><span>оптимальний</span></div>
         <div class="comp-card comp-optimal"><strong>Енергетична</strong><span>оптимальний</span></div>
         <div class="comp-card comp-danger"><strong>Демографічна</strong><span>небезпечний</span></div>
@@ -39,86 +14,129 @@
         <span class="l-mix">змішаний (помірний ризик)</span>
         <span class="l-dng">небезпечний (дефіцит кадрів)</span>
     </div>
-        <section class="card">
-            <h2>1. Загальна інформація про країну</h2>
-            <p><strong>Литовська Республіка</strong> — держава у Північній Європі (Балтійський регіон), член ЄС та НАТО з 2004 року, учасниця Єврозони з 2015 року. Має найбільшу економіку серед країн Балтії, орієнтовану на високотехнологічний експорт, логістику, ІТ та FinTech.</p>
-            <div class="info-grid">
-                <div class="info-box"><span class="info-label">Населення (2026)</span><span class="info-value">~2,89 млн</span></div>
-                <div class="info-box"><span class="info-label">ВВП (2025)</span><span class="info-value">€84,3 млрд</span></div>
-                <div class="info-box"><span class="info-label">ВВП на душу</span><span class="info-value">~€29 170</span></div>
-                <div class="info-box"><span class="info-label">Валюта</span><span class="info-value">Євро (EUR)</span></div>
-            </div>
-        </section>
-        <section class="card">
-            <h2>2. Основні показники та порівняння з пороговими значеннями</h2>
-            <div class="table-responsive">
-                <table>
-                    <thead>
-                        <tr><th>Показник</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2026 (прогноз)</th><th>Поріг безпеки</th><th>Стан</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><td><strong>Зростання ВВП (%)</strong></td><td>2,4%</td><td>0,7%</td><td>3,0%</td><td>2,9%</td><td>2,7%</td><td>≥ 2,0–3,0%</td><td><span class="status safe">Безпечно</span></td></tr>
-                        <tr><td><strong>Інфляція HICP (%)</strong></td><td>18,9%</td><td>8,7%</td><td>0,9%</td><td>3,4%</td><td>5,1%</td><td>≤ 2,0–3,0%</td><td><span class="status warning">Помірний ризик</span></td></tr>
-                        <tr><td><strong>Безробіття (%)</strong></td><td>6,0%</td><td>6,9%</td><td>7,1%</td><td>6,9%</td><td>6,7%</td><td>≤ 6,0–7,0%</td><td><span class="status warning">На межі порогу</span></td></tr>
-                        <tr><td><strong>Держборг (% ВВП)</strong></td><td>38,1%</td><td>36,7%</td><td>37,8%</td><td>39,3%</td><td>43,8%</td><td>≤ 60,0%</td><td><span class="status safe">Безпечно</span></td></tr>
-                        <tr><td><strong>Сальдо бюджету (%)</strong></td><td>-0,6%</td><td>-0,7%</td><td>-1,3%</td><td>-1,8%</td><td>-3,5%</td><td>≥ -3,0%</td><td><span class="status danger">Перевищення</span></td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-        <section class="card">
-            <h2>3. Графік динаміки показників</h2>
-            <div class="chart-container"><canvas id="lithuaniaChart"></canvas></div>
-        </section>
-        <div class="grid-2">
-            <section class="card">
-                <h2>4. Аналіз динаміки</h2>
-                <ul class="styled-list">
-                    <li><strong>ВВП:</strong> Після спаду у 2023 р. (0,7%) економіка відновила зростання до 2,7–3,0% завдяки внутрішньому попиту та експорту послуг.</li>
-                    <li><strong>Інфляція:</strong> Після піку 2022 р.
-                      (18,9%) сповільнилася до 0,9% у 2024 р., але у 2025–2026 рр. зросла до 3,4–5,1% через підвищення акцизів і тарифів.</li>
-                    <li><strong>Держборг:</strong> Залишається низьким для ЄС (~39–44% ВВП при нормі до 60%), попри зростання витрат на оборону.</li>
-                </ul>
-            </section>
-            <section class="card">
-                <h2>5. Основні загрози безпеці</h2>
-                <ul class="styled-list">
-                    <li><strong>Геополітика:</strong> Сусідство з РФ та Білоруссю вимагає значних оборонних видатків та стримує частину інвесторів.</li>
-                    <li><strong>Демографія:</strong> Старіння населення та дефіцит кадрів тиснуть на ринок праці.</li>
-                    <li><strong>Зовнішня залежність:</strong> Економіка чутлива до кон'юнктури головних партнерів у ЄС (Німеччини та країн Скандинавії).</li>
-                </ul>
-            </section>
+
+    <div class="quick-nav">
+        <a href="#country">1. Про країну</a>
+        <a href="#indicators">2. Показники</a>
+        <a href="#charts">3. Графіки</a>
+        <a href="#dynamics">4. Динаміка</a>
+        <a href="#threats">5. Загрози</a>
+        <a href="#conclusion">6. Висновок</a>
+        <a href="#recommendations">7. Рекомендації</a>
+        <a href="#sources">8. Джерела</a>
+    </div>
+
+    <section id="country" class="card">
+        <h2>1. Загальна інформація про країну</h2>
+        <p><strong>Литовська Республіка</strong> — держава у Північній Європі (Балтійський регіон), член ЄС та НАТО з 2004 року, учасниця Єврозони з 2015 року. Має найбільшу економіку серед країн Балтії, орієнтовану на високотехнологічний експорт, логістику, ІТ та FinTech.</p>
+        <div class="info-grid">
+            <div class="info-box"><span class="info-label">Населення (2026)</span><span class="info-value">~2,89 млн</span></div>
+            <div class="info-box"><span class="info-label">ВВП (2025)</span><span class="info-value">€84,3 млрд</span></div>
+            <div class="info-box"><span class="info-label">ВВП на душу</span><span class="info-value">~€29 170</span></div>
+            <div class="info-box"><span class="info-label">Валюта</span><span class="info-value">Євро (EUR)</span></div>
         </div>
-        <section class="card conclusion-card">
-            <h2>6. Загальний висновок</h2>
-            <p>Рівень економічної безпеки Литви є <strong>стабільним із високим запасом фінансової міцності</strong>. Країна забезпечила енергетичну незалежність, утримує держборг значно нижче порогу ЄС та демонструє впевнене зростання ВВП.</p>
-        </section>
-        <section class="card">
-            <h2>7. Джерела статистичних даних</h2>
+    </section>
+
+    <section id="indicators" class="card">
+        <h2>2. Основні показники та порівняння з пороговими значеннями</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr><th>Показник</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2026 (прогноз)</th><th>Поріг безпеки</th><th>Стан</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Зростання ВВП (%)</strong></td><td>2,4%</td><td>0,7%</td><td>3,0%</td><td>2,9%</td><td>2,7%</td><td>≥ 2,0–3,0%</td><td><span class="status safe">Безпечно</span></td></tr>
+                    <tr><td><strong>Інфляція HICP (%)</strong></td><td>18,9%</td><td>8,7%</td><td>0,9%</td><td>3,4%</td><td>5,1%</td><td>≤ 2,0–3,0%</td><td><span class="status warning">Помірний ризик</span></td></tr>
+                    <tr><td><strong>Безробіття (%)</strong></td><td>6,0%</td><td>6,9%</td><td>7,1%</td><td>6,9%</td><td>6,7%</td><td>≤ 6,0–7,0%</td><td><span class="status warning">На межі порогу</span></td></tr>
+                    <tr><td><strong>Держборг (% ВВП)</strong></td><td>38,1%</td><td>36,7%</td><td>37,8%</td><td>39,3%</td><td>43,8%</td><td>≤ 60,0%</td><td><span class="status safe">Безпечно</span></td></tr>
+                    <tr><td><strong>Сальдо бюджету (%)</strong></td><td>-0,6%</td><td>-0,7%</td><td>-1,3%</td><td>-1,8%</td><td>-3,5%</td><td>≥ -3,0%</td><td><span class="status danger">Перевищення</span></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</script>
+<section id="charts" class="card">
+        <h2>3. Візуалізація макроекономічних показників</h2>
+        <div class="grid-2">
+            <div>
+                <p><strong>Динаміка ВВП, інфляції та безробіття (%)</strong></p>
+                <div class="chart-container"><canvas id="lithuaniaChart"></canvas></div>
+            </div>
+            <div>
+                <p><strong>Державний борг vs Поріг ЄС (60% ВВП)</strong></p>
+                <div class="chart-container"><canvas id="debtChart"></canvas></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="grid-2">
+        <section id="dynamics" class="card">
+            <h2>4. Аналіз динаміки</h2>
             <ul class="styled-list">
-                <li><a href="https://worldbank.org" target="_blank" rel="noopener">Світовий банк (World Bank — Lithuania)</a></li>
-                <li><a href="https://imf.org" target="_blank" rel="noopener">Міжнародний валютний фонд (IMF — Lithuania)</a></li>
-                <li><a href="https://europa.eu" target="_blank" rel="noopener">Європейська Комісія (Economic forecast for Lithuania)</a></li>
+                <li><strong>ВВП:</strong> Після спаду у 2023 р. (0,7%) економіка відновила зростання до 2,7–3,0% завдяки внутрішньому попиту та експорту послуг.</li>
+                <li><strong>Інфляція:</strong> Після піку 2022 р. (18,9%) сповільнилася до 0,9% у 2024 р., але у 2025–2026 рр. зросла до 3,4–5,1% через підвищення акцизів і тарифів.</li>
+                <li><strong>Держборг:</strong> Залишається низьким для ЄС (~39–44% ВВП при нормі до 60%), попри зростання витрат на оборону.</li>
             </ul>
         </section>
-    </main>
-    <footer>
-        <div class="container"><p>&copy; 2026 Федорова Єлизавета Олександрівна | ФМТП, група 1-23. Усі права захищено.</p></div>
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script>
-        new Chart(document.getElementById('lithuaniaChart'), {
-            type: 'line',
-            data: {
-                labels: ['2022', '2023', '2024', '2025', '2026 (прогноз)'],
-                datasets: [
-                    { label: 'Зростання ВВП (%)', data: [2.4, 0.7, 3.0, 2.9, 2.7], borderColor: '#006a44', tension: 0.3 },
-                    { label: 'Інфляція (%)', data: [18.9, 8.7, 0.9, 3.4, 5.1], borderColor: '#c1272d', tension: 0.3 },
-                    { label: 'Безробіття (%)', data: [6.0, 6.9, 7.1, 6.9, 6.7], borderColor: '#fdb913', tension: 0.3 }
-                ]
-            },
-            options: { responsive: true, maintainAspectRatio: false }
-        });
-    </script>
-</body>
-</html>
+        <section id="threats" class="card">
+            <h2>5. Основні загрози безпеці</h2>
+            <ul class="styled-list">
+                <li><strong>Геополітика:</strong> Сусідство з РФ та Білоруссю вимагає значних оборонних видатків та стримує частину інвесторів.</li>
+                <li><strong>Демографія:</strong> Старіння населення та дефіцит кадрів тиснуть на ринок праці.</li>
+                <li><strong>Зовнішня залежність:</strong> Економіка чутлива до кон'юнктури головних партнерів у ЄС (Німеччини та країн Скандинавії).</li>
+            </ul>
+        </section>
+    </div>
+
+    <section id="conclusion" class="card conclusion-card">
+        <h2>6. Загальний висновок</h2>
+        <p>Рівень економічної безпеки Литви є <strong>стабільним із високим запасом фінансової міцності</strong>. Країна забезпечила енергетичну незалежність, утримує держборг значно нижче порогу ЄС та демонструє впевнене зростання ВВП.</p>
+    </section>
+
+    <section id="recommendations" class="card rec-card">
+        <h2>7. Рекомендації щодо зміцнення економічної безпеки</h2>
+        <ul class="styled-list">
+            <li><strong>Демографічна та кадрова політика:</strong> Стимулювання трудової рееміграції громадян Литви та спрощення залучення висококваліфікованих ІТ- та інженерних фахівців.</li>
+            <li><strong>Бюджетна консолідація:</strong> Поступове скорочення дефіциту бюджету нижче порогу ЄС (-3,0%) без зменшення критичних інвестицій у безпеку.</li>
+            <li><strong>Енергетична та технологічна автономія:</strong> Подальший розвиток відновлюваної енергетики Балтійського регіону та підтримка експорту сектору FinTech.</li>
+        </ul>
+    </section>
+
+    <section id="sources" class="card">
+        <h2>8. Джерела статистичних даних</h2>
+        <ul class="styled-list">
+            <li><a href="https://worldbank.org" target="_blank" rel="noopener">Світовий банк (World Bank — Lithuania)</a></li>
+            <li><a href="https://imf.org" target="_blank" rel="noopener">Міжнародний валютний фонд (IMF — Lithuania)</a></li>
+            <li><a href="https://europa.eu" target="_blank" rel="noopener">Європейська Комісія (Economic forecast for Lithuania)</a></li>
+        </ul>
+    </section>
+</main>
+<footer>
+    <div class="container"><p>&copy; 2026 Федорова Єлизавета Олександрівна | ФМТП, група 1-23. Усі права захищено.</p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    new Chart(document.getElementById('lithuaniaChart'), {
+        type: 'line',
+        data: {
+            labels: ['2022', '2023', '2024', '2025', '2026 (прогноз)'],
+            datasets: [
+                { label: 'Зростання ВВП (%)', data: [2.4, 0.7, 3.0, 2.9, 2.7], borderColor: '#006a44', tension: 0.3 },
+                { label: 'Інфляція (%)', data: [18.9, 8.7, 0.9, 3.4, 5.1], borderColor: '#c1272d', tension: 0.3 },
+                { label: 'Безробіття (%)', data: [6.0, 6.9, 7.1, 6.9, 6.7], borderColor: '#fdb913', tension: 0.3 }
+            ]
+        },
+        options: { responsive: true, maintainAspectRatio: false }
+    });
+    new Chart(document.getElementById('debtChart'), {
+        type: 'bar',
+        data: {
+            labels: ['2022', '2023', '2024', '2025', '2026 (прогноз)'],
+            datasets: [
+                { label: 'Держборг (% ВВП)', data: [38.1, 36.7, 37.8, 39.3, 43.8], backgroundColor: '#006a44' },
+                { label: 'Поріг ЄС (60%)', data:, type: 'line', borderColor: '#c1272d', pointRadius: 0 }
+            ]
+        },
+        options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true, max: 70 } } }
+    });
+</script>
